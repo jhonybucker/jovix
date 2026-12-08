@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="assets/jovix-perfil.png">
+<title>Jovix — Consultoria em TI</title>
+<meta name="description" content="Consultoria em TI na Pavuna, Rio de Janeiro: diagnóstico de infraestrutura, suporte técnico, redes, backup, segurança, inventário e gestão de chamados para pequenas e médias empresas. Atendimento remoto em todo o Brasil.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0c1a2e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jovix Consultoria em TI">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Jovix — Aperte Ctrl+Z nos problemas de TI da sua empresa">
+<meta property="og:description" content="Diagnóstico de infraestrutura, suporte técnico, redes, backup e segurança para pequenas e médias empresas. Pavuna, RJ — atendimento remoto em todo o Brasil.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jovix — Consultoria em TI">
+<meta name="twitter:description" content="Aperte Ctrl+Z nos problemas de TI da sua empresa. Diagnóstico de infraestrutura e suporte em todo o Brasil.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Jovix Consultoria em TI",
+  "slogan": "Aperte Ctrl+Z nos problemas de TI da sua empresa",
+  "description": "Consultoria de tecnologia para empresas, focada em infraestrutura e suporte: diagnóstico de infraestrutura, suporte técnico, redes, backup e segurança, inventário de TI e gestão de chamados.",
+  "email": "jovix.consultoria@gmail.com",
+  "founder": { "@type": "Person", "name": "Jhony Bucker" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+  "areaServed": [ "Pavuna", "Rio de Janeiro", "Brasil" ],
+  "sameAs": [ "https://www.instagram.com/jovix.consultoria" ],
+  "knowsAbout": [ "Infraestrutura de TI", "Suporte técnico", "Redes", "Backup", "Segurança da informação", "Inventário de TI", "Gestão de chamados" ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --surface2:#eef2f5; --ink:#0f1b2d; --muted:#5a6b82; --line:#dde4ec;
+  --navy:#0c1a2e; --teal:#0a9d84; --teal-dark:#077a66; --amber:#ffb020; --amber-ink:#231a00;
+  --radius:20px; --bottom-padding:0px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0a111e; --surface:#121d30; --surface2:#18263e; --ink:#eaf1f9; --muted:#9db0c7; --line:#24344d; --navy:#eaf1f9; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font-family:Sora,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.04em;text-decoration:none;line-height:1;display:flex;align-items:center;gap:11px}
+.logo-img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;border:1px solid var(--line)}
+.logo span{color:var(--teal)}
+.logo small{display:block;font-family:Manrope,sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap}
+.navlinks a{text-decoration:none;font-weight:700;font-size:14px;padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;border-radius:999px}
+.navlinks a:hover{background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal-dark)}
+.btn-dark{background:var(--navy);color:var(--bg)}
+@media(prefers-color-scheme:dark){.btn-dark{background:#eaf1f9;color:#0a111e}}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-amber{background:var(--amber);color:var(--amber-ink)}
+/* hero */
+.hero{padding:48px 0 28px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:var(--muted)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal);display:block}
+h1{font-family:Sora,sans-serif;font-size:clamp(38px,6vw,62px);line-height:.98;letter-spacing:-.04em;margin:18px 0 16px}
+h1 .ctrl{font-family:"JetBrains Mono",monospace;background:var(--navy);color:#fff;padding:2px 10px 4px;border-radius:10px;white-space:nowrap;font-size:.82em;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+@media(prefers-color-scheme:dark){h1 .ctrl{background:#eaf1f9;color:#0a111e}}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:19px;color:var(--muted);max-width:560px;margin:0 0 24px}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-note{font-size:13px;color:var(--muted);margin-top:14px}
+.hero-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-card{margin-top:14px;background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start}
+@media(prefers-color-scheme:dark){.hero-card{background:#18263e;color:#eaf1f9}}
+.hero-card strong{font-family:Sora,sans-serif}
+.hero-card p{margin:2px 0 0;font-size:14px;opacity:.85}
+.kbd{font-family:"JetBrains Mono",monospace;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-bottom-width:3px;border-radius:7px;padding:1px 7px;font-size:13px;white-space:nowrap}
+/* strip */
+.strip{margin:28px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0}
+.strip ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-weight:700;font-size:14px}
+.strip li{display:flex;gap:8px;align-items:center}
+.strip li::before{content:"";width:7px;height:7px;background:var(--amber);border-radius:50%}
+/* sections */
+section{padding:52px 0 8px}
+h2{font-family:Sora,sans-serif;font-size:clamp(28px,4vw,38px);line-height:1.08;letter-spacing:-.03em;margin:0 0 12px}
+.section-intro{color:var(--muted);max-width:640px;margin:0 0 28px;font-size:17px}
+.label{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:700;color:var(--teal);letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+/* pains */
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.pain-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pain-list li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-weight:600;display:flex;gap:12px;align-items:flex-start}
+.pain-list li span{flex:none;width:26px;height:26px;border-radius:50%;background:#ffe9e9;color:#b42318;display:grid;place-items:center;font-weight:800;font-size:14px;margin-top:1px}
+@media(prefers-color-scheme:dark){.pain-list li span{background:#3a1f24;color:#ff9a94}}
+.pains img{border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.caption{font-size:13px;color:var(--muted);margin-top:8px}
+/* services */
+.services{display:grid;gap:0;border-top:1px solid var(--line)}
+.service{display:grid;grid-template-columns:56px 1fr 1.1fr;gap:18px;padding:22px 4px;border-bottom:1px solid var(--line);align-items:start}
+.service-num{font-family:"JetBrains Mono",monospace;font-weight:700;color:var(--teal);font-size:15px;padding-top:3px}
+.service h3{font-family:Sora,sans-serif;margin:0;font-size:19px;letter-spacing:-.02em}
+.service p{margin:0;color:var(--muted);font-size:15px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.step b{font-family:"JetBrains Mono",monospace;color:var(--teal);font-size:13px}
+.step h3{font-family:Sora,sans-serif;margin:8px 0 6px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+/* kit */
+.kit{background:var(--navy);color:#fff;border-radius:28px;padding:32px;margin-top:20px}
+@media(prefers-color-scheme:dark){.kit{background:#121d30;border:1px solid var(--line);color:#eaf1f9}}
+.kit h2{color:#fff} @media(prefers-color-scheme:dark){.kit h2{color:#eaf1f9}}
+.kit .section-intro{color:rgba(255,255,255,.75)} @media(prefers-color-scheme:dark){.kit .section-intro{color:#9db0c7}}
+.kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.copybox{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:20px}
+@media(prefers-color-scheme:dark){.copybox{background:#18263e;border-color:#24344d}}
+.copybox h3{font-family:Sora,sans-serif;margin:0 0 4px;font-size:17px}
+.copybox .hint{font-size:13px;opacity:.75;margin:0 0 12px}
+.copytext{background:rgba(0,0,0,.22);border-radius:12px;padding:14px 15px;font-size:14px;white-space:pre-line;line-height:1.55}
+@media(prefers-color-scheme:dark){.copytext{background:rgba(0,0,0,.3)}}
+.copy-btn{margin-top:12px;background:#fff;color:#0c1a2e;border:0;border-radius:999px;padding:11px 18px;min-height:44px;font-weight:800;cursor:pointer;font-family:inherit;font-size:14px}
+.copy-btn:active{transform:scale(.98)}
+.usernames{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.usernames span{font-family:"JetBrains Mono",monospace;font-size:13px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 10px;border-radius:999px}
+/* logo */
+.logo-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:28px;align-items:start}
+.logo-stage{background:var(--navy);border-radius:24px;padding:28px;display:grid;gap:18px}
+@media(prefers-color-scheme:dark){.logo-stage{background:#121d30;border:1px solid var(--line)}}
+.logo-perfil-preview{display:flex;align-items:center;gap:18px}
+.logo-perfil-preview img{width:132px;height:132px;border-radius:50%;object-fit:cover;flex:none;border:3px solid rgba(255,255,255,.25)}
+.logo-perfil-preview div{color:#fff}
+.logo-perfil-preview strong{font-family:Sora,sans-serif;font-size:19px;display:block;line-height:1.2}
+.logo-perfil-preview p{margin:4px 0 0;font-size:14px;opacity:.8}
+.logo-wide{border-radius:14px;padding:16px 18px;display:flex;align-items:center;justify-content:center}
+.logo-wide.claro{background:#fff}
+.logo-wide.escuro{background:#0c1a2e;border:1px solid rgba(255,255,255,.18)}
+.logo-wide img{max-height:74px;width:auto;max-width:100%}
+.logo-wide-label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(255,255,255,.65);margin:0}
+@media(prefers-color-scheme:dark){.logo-wide-label{color:#9db0c7}}
+.dl-list{display:grid;gap:10px;margin-top:4px}
+.dl-row{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.dl-row img{width:52px;height:52px;border-radius:12px;object-fit:cover;flex:none;border:1px solid var(--line)}
+.dl-row img.wide{object-fit:contain;background:#fff;padding:4px}
+.dl-row .dl-info{flex:1;min-width:0}
+.dl-row strong{font-family:Sora,sans-serif;font-size:15px;display:block;line-height:1.25}
+.dl-row small{color:var(--muted);font-size:13px;display:block}
+.dl-btn{flex:none;background:var(--teal);color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:11px 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
+.dl-btn:hover{background:var(--teal-dark)}
+.logo-steps{margin:18px 0 0;padding-left:20px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+.logo-steps strong{color:var(--ink)}
+/* post */
+.post-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+.post-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.post-card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.post-body{padding:18px}
+.post-body strong{font-family:Sora,sans-serif}
+.post-body p{font-size:14px;color:var(--muted);margin:6px 0 0;white-space:pre-line}
+/* faq */
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:800;padding:16px 18px;min-height:52px;display:flex;align-items:center}
+details p{padding:0 18px 16px;margin:0;color:var(--muted);font-size:15px}
+/* final */
+.final{margin:52px 0 40px;background:var(--teal);color:#fff;border-radius:28px;padding:36px 32px;text-align:left;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.final h2{color:#fff;margin-bottom:8px}
+.final p{margin:0;opacity:.92;max-width:520px}
+.final .actions{display:grid;gap:10px}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 18px);background:#0c1a2e;color:#fff;padding:12px 18px;border-radius:999px;font-weight:800;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1}
+@media(max-width:860px){
+  .hero-grid,.pains,.kit-grid,.post-grid,.final,.logo-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .service{grid-template-columns:40px 1fr}
+  .service p{grid-column:2}
+  .navlinks{display:none}
+  .hero{padding-top:28px}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.final,.kit{padding:24px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><img class="logo-img" src="assets/jovix-perfil.png" alt="Logo oficial da Jovix"><span style="color:inherit">jovix<span>.</span><small>Consultoria em TI</small></span></a>
+    <nav class="navlinks" aria-label="Navegação">
+      <a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#logo">Sua logo</a><a href="#kit">Kit do Instagram</a><a href="#primeiro-post">Primeiro post</a><a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn-primary" href="#kit" style="min-height:44px;padding:10px 16px">Começar agora</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> Pavuna, RJ &nbsp;•&nbsp; Atendimento remoto em todo o Brasil</span>
+        <h1>Aperte <span class="ctrl">Ctrl+Z</span> nos <em>problemas de TI</em> da sua empresa.</h1>
+        <p class="lead">A Jovix faz o diagnóstico da sua infraestrutura, organiza o suporte e coloca a tecnologia da sua empresa para funcionar — sem você precisar apagar incêndio todo dia.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#kit">Ver tudo pronto para lançar ↓</a>
+          <a class="btn btn-ghost" href="#servicos">Conhecer os serviços</a>
+        </div>
+        <p class="hero-note">Diagnóstico primeiro, venda depois: a Jovix começa entendendo a dor da sua empresa antes de indicar qualquer solução.</p>
+      </div>
+      <div>
+        <div class="hero-img"><img src="assets/hero-atendimento.jpg" alt="Técnico de TI prestando suporte presencial em um computador, ao lado do cliente no escritório" width="1536" height="1024" fetchpriority="high" decoding="async"></div>
+        <div class="hero-card">
+          <div style="font-size:22px">↩</div>
+          <div><strong>Por que “Ctrl+Z”?</strong><p>Porque é o atalho para desfazer o erro. É isso que a Jovix faz: desfaz a bagunça da TI e devolve o controle para você. <span class="kbd">Ctrl</span> + <span class="kbd">Z</span></p></div>
+        </div>
+      </div>
+    </div>
+    <div class="strip"><ul>
+      <li>Diagnóstico de infraestrutura</li><li>Suporte para empresas</li><li>Redes, backup e segurança</li><li>Inventário organizado</li>
+    </ul></div>
+  </div>
+
+  <!-- DORES -->
+  <section class="wrap" id="dores">
+    <p class="label">Você reconhece isso?</p>
+    <h2>Quando a TI vira dor de cabeça, a empresa inteira sente.</h2>
+    <p class="section-intro">Esses são os sinais mais comuns de que está na hora de organizar a tecnologia — antes que um problema pequeno vire prejuízo.</p>
+    <div class="pains">
+      <ul class="pain-list">
+        <li><span>!</span> Computador travando e equipe parada esperando</li>
+        <li><span>!</span> Internet e Wi-Fi caindo bem na hora do pico</li>
+        <li><span>!</span> Ninguém sabe se existe backup — até precisar dele</li>
+        <li><span>!</span> Senhas anotadas em papel e acessos sem controle</li>
+        <li><span>!</span> Ninguém sabe quantos equipamentos a empresa tem</li>
+        <li><span>!</span> Todo problema vira urgência, porque não há rotina de suporte</li>
+      </ul>
+      <div>
+        <img src="assets/dores-escritorio.jpg" alt="Técnico trabalhando em rack de servidores e cabeamento de rede em data center" width="1376" height="768" loading="lazy" decoding="async">
+        <p class="caption">Infraestrutura organizada é o que evita a maioria dessas urgências: rede bem montada, equipamentos inventariados e backup testado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="wrap" id="servicos">
+    <p class="label">Serviços</p>
+    <h2>O que a Jovix faz pela sua empresa</h2>
+    <p class="section-intro">Serviços pensados para pequenas e médias empresas que não têm uma equipe de TI interna — ou têm, mas precisam de organização.</p>
+    <div class="services">
+      <article class="service"><div class="service-num">01</div><h3>Diagnóstico de infraestrutura</h3><p>Levantamento completo de computadores, rede, sistemas e riscos. Você recebe um retrato claro do que está bom, do que é urgente e do que pode esperar.</p></article>
+      <article class="service"><div class="service-num">02</div><h3>Suporte técnico para empresas</h3><p>Atendimento remoto e presencial para resolver o dia a dia: lentidão, erros, impressoras, e-mail, sistemas e acessos da equipe.</p></article>
+      <article class="service"><div class="service-num">03</div><h3>Redes, Wi-Fi e servidores</h3><p>Organização e melhoria da rede cabeada e sem fio, compartilhamentos e servidores, para a empresa parar de conviver com quedas e lentidão.</p></article>
+      <article class="service"><div class="service-num">04</div><h3>Backup e segurança</h3><p>Rotina de backup, antivírus, atualizações e controle de acessos. O básico bem feito, que protege a empresa de perda de dados e golpes.</p></article>
+      <article class="service"><div class="service-num">05</div><h3>Inventário e organização de TI</h3><p>Cadastro de equipamentos, licenças e usuários. Você passa a saber o que tem, onde está e quando precisa trocar — sem surpresa.</p></article>
+      <article class="service"><div class="service-num">06</div><h3>Rotina de chamados</h3><p>Implantação de uma forma simples de abrir e acompanhar chamados, para nenhum pedido se perder no WhatsApp ou na conversa de corredor.</p></article>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="wrap" id="como-funciona">
+    <p class="label">Como funciona</p>
+    <h2>Do diagnóstico ao acompanhamento, em 4 passos</h2>
+    <p class="section-intro">Nada de pacote pronto empurrado. O trabalho começa ouvindo você.</p>
+    <div class="steps">
+      <div class="step"><b>PASSO 1</b><h3>Conversa e diagnóstico</h3><p>Entendemos as dores da empresa e levantamos a situação atual da TI.</p></div>
+      <div class="step"><b>PASSO 2</b><h3>Plano por prioridade</h3><p>Você recebe o que é urgente, o que é importante e o que pode esperar — com ordem clara.</p></div>
+      <div class="step"><b>PASSO 3</b><h3>Execução</h3><p>Correções, organização e melhorias feitas com o menor impacto possível na rotina.</p></div>
+      <div class="step"><b>PASSO 4</b><h3>Acompanhamento</h3><p>Suporte contínuo e rotina preventiva, para o problema não voltar.</p></div>
+    </div>
+    <div style="margin-top:28px">
+      <img src="assets/equipe-processo.jpg" alt="Reunião de equipe em escritório discutindo um projeto de tecnologia" width="1400" height="1400" loading="lazy" decoding="async" style="border-radius:20px;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover">
+      <p class="caption">O diagnóstico é uma conversa, não um formulário: a Jovix entende como a sua empresa trabalha antes de mexer em qualquer equipamento.</p>
+    </div>
+  </section>
+
+  <!-- LOGO OFICIAL -->
+  <section class="wrap" id="logo">
+    <p class="label">Sua marca</p>
+    <h2>Sua logo oficial — e sua foto de perfil</h2>
+    <p class="section-intro">É a mesma marca do topo desta página, agora em arquivo pronto para usar: <strong style="color:var(--ink)">jovix.</strong> em branco sobre o azul-marinho da Jovix, com o ponto em verde. Baixe os arquivos abaixo e use onde precisar.</p>
+    <div class="logo-grid">
+      <div class="logo-stage">
+        <div class="logo-perfil-preview">
+          <img src="assets/jovix-perfil.png" alt="Foto de perfil oficial da Jovix: jovix. em branco sobre fundo azul-marinho, com ponto verde">
+          <div><strong>Assim fica no Instagram</strong><p>O Instagram mostra a foto em círculo — a logo foi feita com margem de segurança para não cortar nada no corte redondo.</p></div>
+        </div>
+        <div>
+          <p class="logo-wide-label" style="margin-bottom:8px">Logo horizontal — fundo claro</p>
+          <div class="logo-wide claro"><img src="assets/jovix-logo-clara.png" alt="Logo horizontal da Jovix em azul-marinho sobre fundo claro"></div>
+        </div>
+        <div>
+          <p class="logo-wide-label" style="margin-bottom:8px">Logo horizontal — fundo escuro</p>
+          <div class="logo-wide escuro"><img src="assets/jovix-logo-escura.png" alt="Logo horizontal da Jovix em branco sobre fundo escuro"></div>
+        </div>
+      </div>
+      <div>
+        <div class="dl-list">
+          <div class="dl-row">
+            <img src="assets/jovix-perfil.png" alt="">
+            <div class="dl-info"><strong>Foto de perfil</strong><small>PNG quadrado 1080 × 1080 — para Instagram, WhatsApp e Gmail</small></div>
+            <a class="dl-btn" href="assets/jovix-perfil.png" download="jovix-foto-de-perfil.png">Baixar ↓</a>
+          </div>
+          <div class="dl-row">
+            <img class="wide" src="assets/jovix-logo-clara.png" alt="">
+            <div class="dl-info"><strong>Logo para fundo claro</strong><small>PNG com fundo transparente — documentos, propostas e site</small></div>
+            <a class="dl-btn" href="assets/jovix-logo-clara.png" download="jovix-logo-fundo-claro.png">Baixar ↓</a>
+          </div>
+          <div class="dl-row">
+            <img src="assets/jovix-logo-escura.png" alt="" style="background:#0c1a2e;object-fit:contain;padding:4px">
+            <div class="dl-info"><strong>Logo para fundo escuro</strong><small>PNG com fundo transparente — capas, artes e apresentações escuras</small></div>
+            <a class="dl-btn" href="assets/jovix-logo-escura.png" download="jovix-logo-fundo-escuro.png">Baixar ↓</a>
+          </div>
+          <div class="dl-row">
+            <img src="assets/jovix-logo-quadrada.png" alt="">
+            <div class="dl-info"><strong>Logo quadrada clara</strong><small>PNG quadrado 1080 × 1080 em fundo branco — posts e documentos</small></div>
+            <a class="dl-btn" href="assets/jovix-logo-quadrada.png" download="jovix-logo-quadrada-clara.png">Baixar ↓</a>
+          </div>
+        </div>
+        <ol class="logo-steps">
+          <li><strong>Para colocar no Instagram:</strong> baixe a foto de perfil acima, abra o app, toque em <strong>Editar perfil → Alterar foto do perfil</strong> e escolha o arquivo baixado.</li>
+          <li><strong>Para o WhatsApp e o Gmail</strong> (jovix.consultoria@gmail.com): use o mesmo arquivo de foto de perfil, na foto da conta.</li>
+          <li><strong>Para propostas e documentos:</strong> use a logo de fundo claro; em artes de fundo escuro, a versão em branco.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- KIT INSTAGRAM -->
+  <section class="wrap" id="kit">
+    <div class="kit">
+      <p class="label" style="color:var(--amber)">Tudo pronto para você</p>
+      <h2>Kit de lançamento do Instagram</h2>
+      <p class="section-intro">A conta <strong>@jovix.consultoria</strong> já está criada. Agora é só colar os textos abaixo no perfil. Toque em “Copiar” em cada bloco.</p>
+      <div class="kit-grid">
+        <div class="copybox">
+          <h3>Nome e @ do perfil</h3>
+          <p class="hint">Conta criada com o e-mail <strong>jovix.consultoria@gmail.com</strong>:</p>
+          <div class="usernames"><span>@jovix.consultoria ✓ criado</span></div>
+          <p class="hint" style="margin-top:12px">Nome de exibição: <strong>Jovix | Consultoria em TI</strong></p>
+          <div style="display:flex;gap:14px;align-items:center;margin-top:4px">
+            <img src="assets/jovix-perfil.png" alt="Foto de perfil oficial da Jovix" style="width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;border:2px solid rgba(255,255,255,.3)">
+            <p class="hint" style="margin:0">Esta é a sua foto de perfil oficial. <a href="#logo" style="font-weight:800;text-decoration:underline">Baixar a logo e ver como colocar →</a></p>
+          </div>
+        </div>
+        <div class="copybox">
+          <h3>Bio pronta</h3>
+          <p class="hint">Cole exatamente assim, uma linha em cada campo da bio:</p>
+          <div class="copytext" id="bio-text">Jovix | Consultoria em TI
+Diagnóstico de infraestrutura e suporte para empresas
+Aperte Ctrl+Z nos problemas de TI da sua empresa
+📍 Pavuna, RJ | Atendimento em todo o Brasil</div>
+          <button class="copy-btn" data-copy="bio-text">Copiar bio</button>
+        </div>
+        <div class="copybox">
+          <h3>Mensagem de apresentação</h3>
+          <p class="hint">Para enviar no WhatsApp às primeiras empresas:</p>
+          <div class="copytext" id="msg-text">Olá! Sou o Jhony, da Jovix — Consultoria em TI.
+
+Ajudo empresas a organizar a tecnologia: diagnóstico de infraestrutura, suporte técnico, redes, backup e inventário de equipamentos.
+
+Posso fazer um diagnóstico inicial da TI da sua empresa e te mostrar, por prioridade, o que precisa de atenção?
+
+Atendo na Pavuna, no Rio, e remotamente em todo o Brasil.</div>
+          <button class="copy-btn" data-copy="msg-text">Copiar mensagem</button>
+        </div>
+        <div class="copybox">
+          <h3>Destaques para criar</h3>
+          <p class="hint">Quatro destaques cobrem o essencial no começo:</p>
+          <div class="copytext">1. Serviços — o que a Jovix faz
+2. Diagnóstico — como funciona a avaliação
+3. Dicas de TI — 1 dica prática por semana
+4. Contato — cidade, área de atendimento e como chamar</div>
+          <button class="copy-btn" data-copy-prev>Copiar lista de destaques</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIMEIRO POST -->
+  <section class="wrap" id="primeiro-post">
+    <p class="label">Primeiro post</p>
+    <h2>Post de apresentação, pronto para publicar</h2>
+    <p class="section-intro">Use a foto ao lado ou uma foto sua no trabalho. A legenda abaixo já está pronta para copiar.</p>
+    <div class="post-grid">
+      <div class="post-card">
+        <img src="assets/hero-atendimento.jpg" alt="Técnico de TI prestando suporte em escritório, imagem sugerida para o primeiro post" loading="lazy" decoding="async">
+        <div class="post-body"><strong>@jovix.consultoria — post de apresentação</strong><p>Imagem sugerida: você prestando suporte ou trabalhando em um equipamento. Foto real passa mais confiança do que arte pronta.</p></div>
+      </div>
+      <div class="copybox" style="background:var(--surface);border-color:var(--line);color:var(--ink)">
+        <h3>Legenda pronta</h3>
+        <p class="hint" style="color:var(--muted);opacity:1">Toque em copiar e cole no Instagram:</p>
+        <div class="copytext" id="caption-text" style="background:var(--surface2);color:var(--ink)">Nasceu a Jovix. 👋
+
+Sou o Jhony e, depois de anos trabalhando com infraestrutura e suporte de TI, criei a Jovix para ajudar empresas a pararem de apagar incêndio com a tecnologia.
+
+Computador travando, internet caindo, backup que ninguém sabe se existe… eu organizo isso.
+
+Começamos pelo diagnóstico: entendo as dores da sua empresa e mostro, por prioridade, o que precisa de atenção.
+
+📍 Pavuna, RJ — atendimento remoto em todo o Brasil.
+
+Aperte Ctrl+Z nos problemas de TI da sua empresa. Me chama no direct.
+
+#ConsultoriaEmTI #SuporteTecnico #InfraestruturaDeTI #PequenasEmpresas #RioDeJaneiro #PavunaRJ #TecnologiaParaEmpresas</div>
+        <button class="copy-btn" data-copy="caption-text" style="background:var(--teal);color:#fff">Copiar legenda</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="wrap" id="sobre">
+    <p class="label">Quem está por trás</p>
+    <h2>Jovix é nome de família — e atendimento de gente de verdade</h2>
+    <p class="section-intro" style="max-width:760px">A Jovix foi criada por <strong style="color:var(--ink)">Jhony</strong>, profissional com experiência em infraestrutura e suporte de TI, sistemas de chamados e inventário. O nome, aprovado em família pela Thaisa, carrega a ideia de uma empresa próxima: quem chama, fala com quem resolve. Base na Pavuna, no Rio de Janeiro, com atendimento remoto para empresas em todo o Brasil.</p>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap" id="faq">
+    <p class="label">Dúvidas frequentes</p>
+    <h2>Perguntas de quem está começando</h2>
+    <div style="margin-top:20px">
+      <details><summary>A Jovix atende fora do Rio de Janeiro?</summary><p>Sim. A base é na Pavuna, RJ, e grande parte do suporte e do diagnóstico pode ser feita remotamente para empresas em todo o Brasil. Atendimentos presenciais são combinados conforme a região.</p></details>
+      <details><summary>Preciso trocar todos os equipamentos?</summary><p>Não necessariamente. O diagnóstico serve justamente para separar o que é urgente do que ainda funciona bem. Muitas vezes, organização, manutenção e backup resolvem a maior parte dos problemas.</p></details>
+      <details><summary>A Jovix atende empresas de qual tamanho?</summary><p>O foco são pequenas e médias empresas que não têm equipe interna de TI, ou que precisam organizar o suporte que já existe.</p></details>
+      <details><summary>Como começa o trabalho?</summary><p>Por uma conversa e um diagnóstico da infraestrutura atual. A partir dele, você recebe um plano por prioridades — e decide o que executar primeiro.</p></details>
+      <details><summary>Posso ter um domínio gratuito jovixconsultoria.com ou .com.br?</summary><p>Domínios .com e .com.br não são gratuitos: são nomes registrados, pagos por ano — o .com.br é registrado no Registro.br (registro.br) e o .com em registradoras credenciadas. O caminho é consultar a disponibilidade de “jovixconsultoria.com.br” e “jovixconsultoria.com” nesses sites e registrar o que estiver livre. Endereços gratuitos existem só como subdomínio de outra plataforma (por exemplo, seusite.wordpress.com), o que passa menos profissionalismo. Enquanto o domínio não sai, o e-mail jovix.consultoria@gmail.com e o Instagram @jovix.consultoria já funcionam como endereço oficial da Jovix.</p></details>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <div class="wrap">
+    <div class="final">
+      <div><h2>Pronto para desfazer a bagunça da TI?</h2><p>Comece pelo diagnóstico. A Jovix entende a sua empresa, organiza a casa e mantém tudo funcionando.</p></div>
+      <div class="actions">
+        <a class="btn btn-amber" href="#kit">Pegar o kit de lançamento</a>
+        <a class="btn btn-ghost" href="#primeiro-post" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)">Ver o primeiro post pronto</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%">
+  <span><strong style="color:var(--ink)">jovix.</strong> — Consultoria em TI • Pavuna, RJ • Todo o Brasil</span>
+  <span>Aperte Ctrl+Z nos problemas de TI da sua empresa.</span>
+</div></footer>
+
+<div class="toast" id="toast" role="status">Copiado ✓</div>
+<script>
+function showToast(msg){
+  var t=document.getElementById('toast'); t.textContent=msg; t.classList.add('show');
+  setTimeout(function(){t.classList.remove('show')},2200);
+}
+function copyText(text){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){showToast('Copiado — é só colar onde você precisa')},function(){fallback()});
+  } else { fallback(); }
+  function fallback(){
+    var ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{document.execCommand('copy'); showToast('Copiado — é só colar onde você precisa');}catch(e){showToast('Selecione o texto e copie manualmente');}
+    document.body.removeChild(ta);
+  }
+}
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var el=document.getElementById(btn.getAttribute('data-copy'));
+    if(el) copyText(el.innerText.trim());
+  });
+});
+document.querySelectorAll('[data-copy-prev]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var box=btn.closest('.copybox'); var el=box ? box.querySelector('.copytext') : null;
+    if(el) copyText(el.innerText.trim());
+  });
+});
+</script>
+</body>
+</html>
